@@ -1,0 +1,48 @@
+#header {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Navbar ajustada */
+#navbar {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    padding: 10px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+#nav_logo {
+    font-size: 55px;
+    color: #000000;
+    align-items: center;
+    gap: 10px;
+}
+
+#nav_list {
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #000000;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding-bottom: 5px;
+}
+
+.nav-item a:hover {
+    color: #ffffff;
+    border-bottom: 3px solid #ffffff;
+}

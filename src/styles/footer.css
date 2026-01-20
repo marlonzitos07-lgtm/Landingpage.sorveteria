@@ -1,0 +1,24 @@
+footer {
+    background-color: #0099ff;
+    overflow: hidden;
+}
+
+footer img {
+    display: block;      /* remove espaço fantasma */
+    width: 100%;
+    margin-top: -2px;
+}
+
+#footer_items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8% 24px;
+}
+
+#copyright {
+    color: #1d1d1d;
+    font-weight: 500;
+}
+
+

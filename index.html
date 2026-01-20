@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/home.css">
+    <link rel="stylesheet" href="src/styles/menu.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+    <link rel="stylesheet" href="src/styles/review.css">
+    <link rel="stylesheet" href="src/styles/login.css">
+
+    <title>SORVETERIA</title>
+</head>
+<body>    
+    <header>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0099ff" fill-opacity="1" d="M0,32L21.8,26.7C43.6,21,87,11,131,37.3C174.5,64,218,128,262,149.3C305.5,171,349,149,393,149.3C436.4,149,480,171,524,197.3C567.3,224,611,256,655,266.7C698.2,277,742,267,785,229.3C829.1,192,873,128,916,128C960,128,1004,192,1047,197.3C1090.9,203,1135,149,1178,154.7C1221.8,160,1265,224,1309,224C1352.7,224,1396,160,1418,128L1440,96L1440,0L1418.2,0C1396.4,0,1353,0,1309,0C1265.5,0,1222,0,1178,0C1134.5,0,1091,0,1047,0C1003.6,0,960,0,916,0C872.7,0,829,0,785,0C741.8,0,698,0,655,0C610.9,0,567,0,524,0C480,0,436,0,393,0C349.1,0,305,0,262,0C218.2,0,175,0,131,0C87.3,0,44,0,22,0L0,0Z"></path></svg>
+        </svg>
+        
+        <div>
+            <nav id="navbar">
+                <i class="fa-solid fa-ice-cream" id="nav_logo">Delícia Gelada</i>
+
+                <ul id="nav_list">
+                    <li class="nav-item">
+                        <a href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu">Cardápio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#reviews">Avaliações</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html">Login</a>
+                    </li>
+                </ul>
+
+                <button class="btn-compra">
+                    <i class="fa-solid fa-gift"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+                    <div id="cta">
+                        <h1 class="title">
+                            Bem-vindo à Sorveteria 
+                            <span>Delícia Gelada!</span>
+                        </h1>
+                        <p class="description">
+                        O sorvete é uma das sobremesas mais apreciadas do mundo, resultado de uma tradição que atravessa gerações e culturas.
+                        Fundada em 2011, a Delícia Gelada nasceu com o compromisso de oferecer qualidade, sabor e excelência em cada produto.
+                        Trabalhamos com ingredientes selecionados e processos cuidadosos para garantir uma experiência única.
+                        Nossos sabores unem inovação e receitas clássicas, atendendo aos mais diversos paladares.
+                        Cada detalhe é pensado para proporcionar momentos de prazer e bem-estar.
+                        Ao longo dos anos, construímos uma marca sólida, baseada na confiança e na satisfação dos nossos clientes.
+                        Delícia Gelada: tradição, qualidade e sabor que encantam todos os dias. 🍨
+                        </p>
+
+                        <div id="cta_buttons">
+                            <a href="#menu" class="btn-default">
+                                Ver Cardápio
+                            </a>
+
+                            <a href="tel:5599999999" class="btn-default phone-btn">
+                                    <i class="fa-solid fa-phone"></i>
+                                (55) 9 9999-9998
+                            </a>
+                        </div>
+
+                        <div class="social-media-buttons">
+                            <a href="#">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                            <a href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div id="banner">
+                        <img src="src/styles/img/pngegg (2).png" alt="Imagem de sorvete">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="title-car">Cardápio</h2>
+            <h3 class="subtitle-car">Nossos sabores</h3>
+
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div class="dish-image">
+                        <img src="src/styles/img/pngegg (3).png" alt="Sorvete">
+                    </div>
+
+                    <h3 class="dish-title">
+                        Cestinha dos Sonhos
+                    </h3>
+
+                    <span class="dish-description">
+                        Deliciosa cestinha waffle crocante,
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span> (355+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$15,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                    
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div class="dish-image">
+                        <img src="src/styles/img/pngegg (4).png" alt="Sorvete">
+                    </div>
+
+                    <h3 class="dish-title">
+                        Cestinha dos Sonhos
+                    </h3>
+
+                    <span class="dish-description">
+                        Sorvete de morango com calda da fruta,
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span> (355+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$10,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                    
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div class="dish-image">
+                        <img src="src/styles/img/pngegg (5).png" alt="Sorvete">
+                    </div>
+
+                    <h3 class="dish-title">
+                        Cestinha dos Sonhos
+                    </h3>
+
+                    <span class="dish-description">
+                        Clássico sundae com sorvete de creme,
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span> (355+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$18,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                    
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div class="dish-image">
+                        <img src="src/styles/img/pngegg (6).png" alt="Sorvete">
+                    </div>
+
+                    <h3 class="dish-title">
+                        Cestinha dos Sonhos
+                    </h3>
+
+                    <span class="dish-description">
+                        Deliciosa combinação de banana, sorvete, chocolate.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span> (355+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$35,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                    
+                </div>    
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+    <div id="reviews_content">
+        <h2 class="section-title">Avaliações</h2>
+        <h3 class="section-subtitle">Comentários de nossos clientes</h3>
+    </div>
+
+    <div id="feedbacks">
+        <div class="feedbacks">
+            <img src="src/styles/img/pngegg (8).png" class="feedback-avatar" alt="">
+            <div class="feedback-content">
+                <p>
+                    Marcos.L
+                    <span>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                </p>
+                <p>
+                    “Uma experiência incrível do início ao fim! Os sorvetes da Delícia Gelada têm sabor marcante, textura perfeita e uma variedade que agrada todos os gostos. O atendimento é excelente e o ambiente é muito agradável. Dá pra sentir o cuidado e a qualidade em cada detalhe. Recomendo demais!”
+                </p>
+            </div>
+        </div>
+
+        <div class="feedbacks">
+            <img src="src/styles/img/pngegg (8).png" class="feedback-avatar" alt="">
+            <div class="feedback-content">
+                <p>
+                    Marcos.L
+                    <span>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                </p>
+                <p>
+                    “Simplesmente os melhores sorvetes da região! A Delícia Gelada combina tradição com inovação, oferecendo sabores únicos e sempre fresquinhos. O atendimento é rápido e atencioso, e o padrão de qualidade se mantém sempre alto. Com certeza é um lugar que dá vontade de voltar sempre.”
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="reviews-button">
+        <button class="btn-avaliação">
+        ver mais Avaliações
+        </button>
+    </div>
+</section>
+    </main>
+    <footer>
+        <img src="src/styles/img/wave (2).svg" alt="">
+
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2025 Marlon.S
+            </span>
+        </div>
+    </footer>
+
+</body>
+</html>

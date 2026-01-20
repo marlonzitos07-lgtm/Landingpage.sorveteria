@@ -1,0 +1,81 @@
+#reviews {
+    padding: 80px 0;
+    margin: 115px; /* aumenta ou diminui */
+}
+
+/* títulos */
+#reviews_content {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-title {
+    font-size: 60px;
+    color: #0099ff;
+}
+
+.section-title:hover {
+    color: #e9a209;
+}
+
+.section-subtitle {
+    font-size: 35px;
+}
+
+/* container dos feedbacks */
+#feedbacks {
+    max-width: 1100px;
+    margin: 0 auto 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* card */
+.feedbacks {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* avatar */
+.feedback-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.feedback-content span {
+    color: #e9a209;
+}
+
+.feedback-content p {
+    font-size: 14px;
+    color: #000;
+}
+
+.reviews-button {
+    max-width: 1100px;     /* mesma largura dos comentários */
+    margin: 20px auto 0;  /* centraliza o container */
+    display: flex;
+    justify-content: flex-start; /* botão à esquerda */
+}
+.btn-avaliação {
+    background-color: #000; /* amarelo suave */
+    color: #ffffff;
+    font-size: 20px;
+    border: none;
+    padding: 10px 30px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 20px; /* pill igual da imagem */
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-avaliação:hover {
+    background-color: #e9a209;
+}
